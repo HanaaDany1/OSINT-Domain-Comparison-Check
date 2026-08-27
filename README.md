@@ -4,7 +4,7 @@ A python script that checks the integrated Google and other third party tags of 
 
 To use the script you can start by downloading it in the correct working folder then launching it; 
 
- python3 domainv2.py --domains domain1[.]com domain2[.]com domain3[.]com 
+ ` python3 domainv2.py --domains domain1[.]com domain2[.]com domain3[.]com `
 
 this command will show you a stylized table as the script main task is to;  
 
@@ -21,8 +21,9 @@ this command will show you a stylized table as the script main task is to;
 
 
 you can get the full analytical data in a JSON file by adding the JSON flag;
-python3 domainv2.py --domains domain1[.]com domain2[.]com domain3[.]com --json-out output.json
+
+`python3 domainv2.py --domains domain1[.]com domain2[.]com domain3[.]com --json-out output.json`
 
 SPECIAL NOTE
 If you are working in an air-gapped environment or analyzing archived page captures, pass locally saved HTML files and certificate dumps directly:
-python3 domainv2.py --files domain1[.]html domain2[.]html --certs domain1[.]pem domain2[.]pem
+`python3 domainv2.py --files domain1[.]html domain2[.]html --certs domain1[.]pem domain2[.]pem`
