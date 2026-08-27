@@ -1,5 +1,5 @@
 # OSINT-Domain-Comparison-Check
-A python script that checks the integrated Google and other third party tags of multiple domains (websites) to map out a potential connected infrastructure. Used in OSINV of malicious/suspicious websites/domains.
+A python script that map out a potential connected infrastructure. Used in OSINV of malicious/suspicious websites/domains.
 
 
 To use the script you can start by downloading it in the correct working folder then launching it; 
